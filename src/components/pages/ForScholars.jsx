@@ -34,10 +34,10 @@ const ForScholars = () => {
       status: "Upcoming",
       statusColor: "#f39c12",
       timeline: [
-        { label: "Applications Open", date: "August 14, 2026" },
-        { label: "Application Submission Deadline", date: "October 30, 2026" },
-        { label: "Release of Admit Cards / Roll Numbers", date: "In Process" },
-        { label: "KEI HSSP Test", date: "November 08, 2026" },
+        { label: "Applications Open", date: "Stay Tuned" },
+        { label: "Application Submission Deadline", date: "Stay Tuned" },
+        { label: "Release of Admit Cards / Roll Numbers", date: "Stay Tuned" },
+        { label: "KEI HSSP Test", date: "Stay Tuned" },
         
         // { label: "Results & Document Verification", date: "December 20, 2026" }
       ]
@@ -85,7 +85,7 @@ const ForScholars = () => {
                   <span className="status-badge" style={{ backgroundColor: item.statusColor }}>
                     {item.status}
                   </span>
-                  <h3>{item.program} Exam Form Timeline (2027 Batch)</h3>
+                  <h3>{item.program} Exam Form Timeline (2028 Batch)</h3>
                 </div>
                 <div className="date-card-body" style={{ marginTop: "24px" }}>
                   <div style={{ display: "flex", flexDirection: "column", gap: "24px", position: "relative", paddingLeft: "24px", borderLeft: "2px solid #e4eef4", textAlign: "left" }}>
